@@ -1,0 +1,1 @@
+explorer++.exe --enable-features DualPane --enable-features Plugins --change-notify-mode filesystem --language FR --enable-logging
